@@ -1,10 +1,13 @@
-module java.musclecrew {
+module cl.musclecrew {
     requires javafx.controls;
     requires javafx.fxml;
 
     requires org.controlsfx.controls;
     requires org.kordamp.bootstrapfx.core;
+    requires java.sql;
 
-    opens java.musclecrew to javafx.fxml;
-    exports java.musclecrew;
+    opens cl.musclecrew to javafx.fxml;
+    opens cl.musclecrew.controller to javafx.fxml;
+    opens cl.musclecrew.model to javafx.base;
+    exports cl.musclecrew;
 }

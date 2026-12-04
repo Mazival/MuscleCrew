@@ -1,4 +1,4 @@
-package java.musclecrew;
+package cl.musclecrew;
 
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
