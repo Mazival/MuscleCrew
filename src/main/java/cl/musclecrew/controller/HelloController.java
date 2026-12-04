@@ -52,7 +52,7 @@ public class HelloController {
     @FXML private TableColumn<Membresia, String> colCosto;
     @FXML private Label lblMensaje;
 
-    /** Registro actualmente en edición; null si se está creando uno nuevo. */
+
     private Membresia enEdicion;
 
     @FXML
